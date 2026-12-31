@@ -1,0 +1,31 @@
+using System;
+using System.Diagnostics;
+using System.Threading;
+using System.IO;
+class Soak {
+ static void Main(){
+  var song=new Song();song.tempo=96;song.Compose(0,true);song.Extend(0);
+  var raw=new byte[96000];for(int j=0;j<48000;j++){short v=(short)(6800*Math.Sin(j*.03));raw[2*j]=(byte)v;raw[2*j+1]=(byte)(v>>8);}
+  foreach(int q in new[]{0,1,2}){
+   for(int j=0;j<4;j++)song.parts[q].clips[j].pcm=raw;
+   Vault.Plan(song,q,"Add strings and add a pad and an arpeggio");
+   song.parts[q].Row(10).Add(new Hit(4,58,3));
+  }
+  song.SetVocal(raw,0);song.send[1]=40;song.glue=25;song.duck[1]=45;
+  var wav=Render.SongMix(song,new[]{0,1,2});
+  foreach(int depth in new[]{5,7,9}){
+   using(var s=new Audio()){
+    s.Depth=depth;s.Volume=0;
+    if(!s.StartOutput())throw new Exception(s.Problem);
+    s.PlayFile(wav,true);
+    var time=Stopwatch.StartNew();int runs=0;
+    while(time.ElapsedMilliseconds<16000){
+     if(runs<5){song.seed++;song.Compose(1,true);Render.SongMix(song,new[]{0,1,0,1,2,1});runs++;}
+     Thread.Sleep(155);
+    }
+    File.AppendAllText("soak.log",string.Format("Muted 13-track playback with {0} concurrent mix renders over {1:F2} s. Target {2} ms, final {3} ms, {4} blocks completed, {5} empty queues, largest batch {6}, MMCSS {7}, error {8}.\r\n",runs,time.Elapsed.TotalSeconds,10*depth,10*s.EffectiveDepth,s.CompletedBlocks,s.Starved,s.LargestBatch,s.Scheduled,s.Problem??"none"));
+    if(s.CompletedBlocks<1200||s.Problem!=null)throw new Exception("Worker stalled");
+   }
+  }
+ }
+}

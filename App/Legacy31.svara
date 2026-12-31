@@ -1,0 +1,640 @@
+<?xml version="1.0"?>
+<Song xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <form>1</form>
+  <tempo>117</tempo>
+  <space>28</space>
+  <light>44</light>
+  <density>1</density>
+  <mode>0</mode>
+  <tonic>0</tonic>
+  <seed>143627</seed>
+  <drums>true</drums>
+  <bass>true</bass>
+  <keys>true</keys>
+  <patch>
+    <int>1</int>
+    <int>3</int>
+    <int>6</int>
+    <int>7</int>
+  </patch>
+  <volume>
+    <int>80</int>
+    <int>46</int>
+    <int>64</int>
+    <int>68</int>
+  </volume>
+  <pan>
+    <int>0</int>
+    <int>-24</int>
+    <int>0</int>
+    <int>13</int>
+  </pan>
+  <mute>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+  </mute>
+  <prompt>Warm acoustic guitar, soft piano chords, gentle drums, 74 bpm</prompt>
+  <parts>
+    <Scene>
+      <feel>
+        <timing>30</timing>
+        <pitch>47</pitch>
+        <octave>0</octave>
+        <energy>0</energy>
+        <noise>0</noise>
+        <space>0</space>
+        <harmony>0</harmony>
+        <air>0</air>
+        <pulse>0</pulse>
+        <vibe />
+      </feel>
+      <clips>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+        <Clip>
+          <pcm>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</pcm>
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+      </clips>
+      <older>
+        <Take>
+          <pcm>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</pcm>
+          <bpm>117</bpm>
+        </Take>
+      </older>
+      <takeTempo>0</takeTempo>
+      <take />
+      <words />
+      <Notes>
+        <ArrayOfHit>
+          <Hit>
+            <at>3</at>
+            <key>58</key>
+            <len>6</len>
+            <vel>92</vel>
+            <on>0</on>
+            <off>0</off>
+            <curve>gIGCgw==</curve>
+          </Hit>
+        </ArrayOfHit>
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+      </Notes>
+    </Scene>
+    <Scene>
+      <feel>
+        <timing>30</timing>
+        <pitch>65</pitch>
+        <octave>0</octave>
+        <energy>0</energy>
+        <noise>0</noise>
+        <space>0</space>
+        <harmony>0</harmony>
+        <air>0</air>
+        <pulse>0</pulse>
+        <vibe />
+      </feel>
+      <clips>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+      </clips>
+      <older />
+      <takeTempo>0</takeTempo>
+      <take />
+      <words />
+      <Notes>
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+      </Notes>
+    </Scene>
+    <Scene>
+      <feel>
+        <timing>30</timing>
+        <pitch>65</pitch>
+        <octave>0</octave>
+        <energy>0</energy>
+        <noise>0</noise>
+        <space>0</space>
+        <harmony>0</harmony>
+        <air>0</air>
+        <pulse>0</pulse>
+        <vibe />
+      </feel>
+      <clips>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+      </clips>
+      <older />
+      <takeTempo>0</takeTempo>
+      <take />
+      <words />
+      <Notes>
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+      </Notes>
+    </Scene>
+    <Scene>
+      <feel>
+        <timing>30</timing>
+        <pitch>65</pitch>
+        <octave>0</octave>
+        <energy>0</energy>
+        <noise>0</noise>
+        <space>0</space>
+        <harmony>0</harmony>
+        <air>0</air>
+        <pulse>0</pulse>
+        <vibe />
+      </feel>
+      <clips>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+      </clips>
+      <older />
+      <takeTempo>0</takeTempo>
+      <take />
+      <words />
+      <Notes>
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+      </Notes>
+    </Scene>
+    <Scene>
+      <feel>
+        <timing>30</timing>
+        <pitch>65</pitch>
+        <octave>0</octave>
+        <energy>0</energy>
+        <noise>0</noise>
+        <space>0</space>
+        <harmony>0</harmony>
+        <air>0</air>
+        <pulse>0</pulse>
+        <vibe />
+      </feel>
+      <clips>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+      </clips>
+      <older />
+      <takeTempo>0</takeTempo>
+      <take />
+      <words />
+      <Notes>
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+      </Notes>
+    </Scene>
+    <Scene>
+      <feel>
+        <timing>30</timing>
+        <pitch>65</pitch>
+        <octave>0</octave>
+        <energy>0</energy>
+        <noise>0</noise>
+        <space>0</space>
+        <harmony>0</harmony>
+        <air>0</air>
+        <pulse>0</pulse>
+        <vibe />
+      </feel>
+      <clips>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+      </clips>
+      <older />
+      <takeTempo>0</takeTempo>
+      <take />
+      <words />
+      <Notes>
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+      </Notes>
+    </Scene>
+    <Scene>
+      <feel>
+        <timing>30</timing>
+        <pitch>65</pitch>
+        <octave>0</octave>
+        <energy>0</energy>
+        <noise>0</noise>
+        <space>0</space>
+        <harmony>0</harmony>
+        <air>0</air>
+        <pulse>0</pulse>
+        <vibe />
+      </feel>
+      <clips>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+      </clips>
+      <older />
+      <takeTempo>0</takeTempo>
+      <take />
+      <words />
+      <Notes>
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+      </Notes>
+    </Scene>
+    <Scene>
+      <feel>
+        <timing>30</timing>
+        <pitch>65</pitch>
+        <octave>0</octave>
+        <energy>0</energy>
+        <noise>0</noise>
+        <space>0</space>
+        <harmony>0</harmony>
+        <air>0</air>
+        <pulse>0</pulse>
+        <vibe />
+      </feel>
+      <clips>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+        <Clip>
+          <pcm />
+          <name />
+          <fine>0</fine>
+          <start>0</start>
+          <end>100</end>
+          <offset>0</offset>
+          <fadeIn>5</fadeIn>
+          <fadeOut>30</fadeOut>
+          <reverse>false</reverse>
+          <normalize>false</normalize>
+        </Clip>
+      </clips>
+      <older />
+      <takeTempo>0</takeTempo>
+      <take />
+      <words />
+      <Notes>
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+        <ArrayOfHit />
+      </Notes>
+    </Scene>
+  </parts>
+  <rack>
+    <Strip>
+      <fx>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </fx>
+      <curve>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+      </curve>
+      <bypass>false</bypass>
+      <glue>0</glue>
+      <room>0</room>
+      <drive>0</drive>
+    </Strip>
+    <Strip>
+      <fx>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </fx>
+      <curve>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+      </curve>
+      <bypass>false</bypass>
+      <glue>0</glue>
+      <room>0</room>
+      <drive>0</drive>
+    </Strip>
+    <Strip>
+      <fx>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </fx>
+      <curve>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+      </curve>
+      <bypass>false</bypass>
+      <glue>0</glue>
+      <room>0</room>
+      <drive>0</drive>
+    </Strip>
+    <Strip>
+      <fx>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>68</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </fx>
+      <curve>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+      </curve>
+      <bypass>false</bypass>
+      <glue>0</glue>
+      <room>0</room>
+      <drive>0</drive>
+    </Strip>
+    <Strip>
+      <fx>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </fx>
+      <curve>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+      </curve>
+      <bypass>false</bypass>
+      <glue>0</glue>
+      <room>0</room>
+      <drive>0</drive>
+    </Strip>
+    <Strip>
+      <fx>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+        <int>0</int>
+      </fx>
+      <curve>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+        <int>100</int>
+      </curve>
+      <bypass>false</bypass>
+      <glue>0</glue>
+      <room>0</room>
+      <drive>0</drive>
+    </Strip>
+  </rack>
+  <custom>
+    <int>0</int>
+    <int>2</int>
+    <int>0</int>
+  </custom>
+  <audioLevel>
+    <int>78</int>
+    <int>78</int>
+  </audioLevel>
+  <audioPan>
+    <int>0</int>
+    <int>0</int>
+  </audioPan>
+  <audioMute>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+  </audioMute>
+  <swing>0</swing>
+  <master>85</master>
+  <electronic>false</electronic>
+</Song>

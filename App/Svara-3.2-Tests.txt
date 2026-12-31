@@ -1,0 +1,37 @@
+Svara Studio 3.2 | Windows x64 | 30 December 2026
+Automated checks. No user recording, microphone acoustics, external MIDI controller, Live session import or speaker listening test.
+441 pitch checks passed. Worst cents error 3.60804278507476
+Silence and 99 random noise windows rejected.
+Format query only, input / output: 0 / 0
+Mic devices: Microphone Array
+MIDI devices: 
+Simulated MIDI triad, extra note, inversion and velocity-zero release passed.
+All six simulated guitar strings passed from 48 kHz PCM through tuner scoring.
+Temporary progress save, replacement and reload passed.
+Project round trip, stereo WAV and multitrack MIDI passed.
+Simulated five-note hum through PCM, note extraction and arrangement passed. Prompt, raw take and multilingual lyrics verified.
+A4: 264 cycles in 600 ms; largest inter-block change 543 vs 634 overall (PCM16). Tail reached zero.
+48-voice stress peak 23908 of 32767; bounded without sample wrap.
+Fallback tests 50/70/90 ms passed. Adaptive playback targeting 50 ms, ended at 50 ms, MMCSS True. 572 blocks in 5.57 seconds, 0 empty queues. Largest completion batch 1. 
+Transpose, drum preservation, undo and four aligned stereo 48 kHz WAV stems with MIDI passed.
+Embedded offline manual verified, including stage screenshots.
+Project written by Svara 2.1 opened with notes, take, lyrics, instrument and tempo intact.
+80 bars at 50 bpm rendered 73728044 bytes in 2675 ms. Clip transcription, auto backing, isolated copy and corrupt WAV rejection passed.
+Clip import, six lanes, FX, automation, instruments, swing, new and legacy section counts, timeline and stems passed.
+Svara 3.0 project verified with audio clip, take, tempo and melody intact.
+All three retry modes recovered the five expected notes from synthetic PCM including a repeat.
+Passed synthetic PCM vibrato, harmonics, quiet noise, repeats, octave errors, semitone transitions, timing, note curves, tempo suggestion, three vibes, plan preview and undo, cleanup, take bank, bar comp, MIDI markers and bounded re-roll.
+Loaded a project written by 3.1 with timing, expression, earlier take, clip, devices and order intact.
+Twelve tracks passed copy and mute checks. Room send, sidechain attenuation, mono correlation, arrangement layers, eight-track MIDI re-import, repeat separation and truncated MIDI rejection passed.
+Verified manual comp, continuous vocal over repeated blocks, section isolation, vocal mute, 24-bit stereo PCM direct output and 13 aligned 48 kHz stems.
+Recovery rotation and reload passed. Personal practice rounds passed on piano, guitar and voice with built-in completion records unchanged.
+30 starter lessons rendered and links checked.
+Exercises, views, live steps, MIDI events and single-note scoring passed.
+
+Muted Windows audio stress harness using the same engine and a separate entry point
+Muted 13-track playback with 5 concurrent mix renders over 16.11 s. Target 50 ms, final 50 ms, 1608 blocks completed, 0 empty queues, largest batch 1, MMCSS True, error none.
+Muted 13-track playback with 5 concurrent mix renders over 16.16 s. Target 70 ms, final 70 ms, 1614 blocks completed, 0 empty queues, largest batch 1, MMCSS True, error none.
+Muted 13-track playback with 5 concurrent mix renders over 16.01 s. Target 90 ms, final 90 ms, 1599 blocks completed, 0 empty queues, largest batch 1, MMCSS True, error none.
+
+Tested binary SHA256 70D8A79DAA3CC30B5609582A246CE64CCAB6BBEE3BA4321737AA5E3676AAF674
+Verified packaged MSI SHA256 52CF5F81475438A71A62F270BB30AB5277368CAA25196B05BA6DC21D4765A5BD
